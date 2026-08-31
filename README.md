@@ -1,23 +1,13 @@
 <h1 align="center">Hi 👋, I'm Sudarshan Shinde</h1>
 
-<h3 align="center">Java Full Stack Engineer | Spring Boot | React | Microservices | REST APIs</h3>
+<h3 align="center">
+Java Full Stack Engineer | Spring Boot | React | Microservices | REST APIs
+</h3>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=sudarshans2004">
-    <img src="https://komarev.com/ghpvc/?username=sudarshans2004&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/sudarshans2004?tab=followers">
-    <img src="https://img.shields.io/github/followers/sudarshans2004?label=Followers&style=flat" alt="GitHub Followers"/>
-  </a>
-  <a href="https://github.com/sudarshans2004?tab=repositories">
-    <img src="https://img.shields.io/github/stars/sudarshans2004?label=Stars&style=flat" alt="GitHub Stars"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=sudarshans2004&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub Trophies"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=sudarshans2004&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/sudarshans2004?label=Followers&style=flat" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/sudarshans2004?label=Stars&style=flat" alt="GitHub Stars"/>
 </p>
 
 ---
@@ -46,15 +36,15 @@ I'm a Java Full Stack Engineer focused on building real-world applications using
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/>
 </p>
 
-### 🌱 Backend
+### 🌱 Backend Development
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="45" height="45" alt="Spring"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="45" height="45" alt="Spring Boot"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hibernate/hibernate-original.svg" width="45" height="45" alt="Hibernate"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js"/>
 </p>
 
-### ⚛️ Frontend
+### ⚛️ Frontend Development
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45" alt="React"/>
@@ -88,8 +78,8 @@ I'm a Java Full Stack Engineer focused on building real-world applications using
 <p align="center">
   <img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk"/>
   <img src="https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge&logo=spring"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-Architecture-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Microservices-Architecture-purple?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Microservices-purple?style=for-the-badge"/>
 </p>
 
 <p align="center">
@@ -108,81 +98,19 @@ I'm a Java Full Stack Engineer focused on building real-world applications using
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sudarshans2004&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudarshans2004&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
-
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sudarshans2004&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=sudarshans2004&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
 
-## 📈 GitHub Contribution Graph
+## 🏥 Current Project
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sudarshans2004&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
-</p>
+### Hospital Management System
 
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sudarshans2004&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=7" alt="GitHub Trophies"/>
-</p>
-
----
-
-## 📋 GitHub Profile Summary
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudarshans2004&theme=tokyonight" alt="GitHub Profile Details"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sudarshans2004&theme=tokyonight" alt="GitHub Statistics"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sudarshans2004&theme=tokyonight" alt="Repositories Per Language"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sudarshans2004&theme=tokyonight" alt="Most Commit Language"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/sudarshans2004/YOUR_REPOSITORY_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudarshans2004&repo=YOUR_REPOSITORY_1&theme=tokyonight&hide_border=true" alt="Featured Project 1"/>
-  </a>
-  <a href="https://github.com/sudarshans2004/YOUR_REPOSITORY_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudarshans2004&repo=YOUR_REPOSITORY_2&theme=tokyonight&hide_border=true" alt="Featured Project 2"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sudarshans2004/YOUR_REPOSITORY_3">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudarshans2004&repo=YOUR_REPOSITORY_3&theme=tokyonight&hide_border=true" alt="Featured Project 3"/>
-  </a>
-  <a href="https://github.com/sudarshans2004/YOUR_REPOSITORY_4">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudarshans2004&repo=YOUR_REPOSITORY_4&theme=tokyonight&hide_border=true" alt="Featured Project 4"/>
-  </a>
-</p>
-
----
-
-## 🏥 Current Project — Hospital Management System
-
-I'm currently working on a full-stack Hospital Management System using modern Java backend technologies.
+A full-stack Hospital Management System built using modern Java backend and frontend technologies.
 
 ### Backend
 
@@ -249,10 +177,6 @@ Currently exploring AI integration with Java applications using LangChain4j.
   </a>
 </p>
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/sudarshanshinde033?theme=dark&font=Baloo%202" alt="LeetCode Statistics"/>
-</p>
-
 ---
 
 ## 🎯 2026 Goals
@@ -277,9 +201,11 @@ Currently exploring AI integration with Java applications using LangChain4j.
   <a href="https://github.com/sudarshans2004">
     <img src="https://img.shields.io/badge/GitHub-Sudarshan%20Shinde-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+
   <a href="https://www.linkedin.com/in/sudarshan-shinde-702163258/">
     <img src="https://img.shields.io/badge/LinkedIn-Sudarshan%20Shinde-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+
   <a href="https://leetcode.com/u/sudarshanshinde033/">
     <img src="https://img.shields.io/badge/LeetCode-Sudarshan%20Shinde-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
   </a>
